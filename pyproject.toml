@@ -1,0 +1,29 @@
+[project]
+name = "financial-rag"
+version = "0.1.0"
+description = "Financial RAG Chatbot with LangChain and Qdrant"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-openai>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-qdrant>=0.2.0",
+    "langchain-community>=0.3.0",
+    "langchain-text-splitters>=0.3.0",
+    "qdrant-client>=1.12.0",
+    "sentence-transformers>=3.0.0",
+    "datasets>=3.0.0",
+    "streamlit>=1.40.0",
+    "python-dotenv>=1.0.0",
+    "tqdm>=4.66.0",
+    "ragas>=0.4.0",
+    "jsonref>=1.1.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

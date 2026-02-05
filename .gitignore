@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# Qdrant storage
+qdrant_storage/
+qdrant_data/
+
+# Evaluation results
+eval_results.csv
+
+# IDE
+.idea/
+.vscode/
